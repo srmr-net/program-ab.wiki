@@ -30,6 +30,7 @@ For a sample AIML 2.0 bot configured for Program AB, see the companion project [
 
 ### Run Program AB
 **Windows**
+
 Modify the run.bat file for your needs. Command line options are
 
 | action=chat | run the bot and have a chat | 
@@ -41,4 +42,5 @@ Modify the run.bat file for your needs. Command line options are
 | trace=true | print out useful tracing information |
 
 **Mac or Linux**
+
 Same as Windows, but use run.sh instead of run.bat.
